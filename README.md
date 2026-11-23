@@ -18,15 +18,24 @@ Use direct links. Built-in support for download managers like [AB Download Manag
 
 Install this script,
 
-select files,
+**Select** files,
 
-click Download button,
+Click Download button,
 
-choose the way you prefer.
+Choose the way you prefer.
 
 ![usage](https://github.com/user-attachments/assets/36378f19-9966-414d-a344-82845a3087d0)
 
 ## Download Methods
+
+### Overview
+
+| Method | Folder Download |
+| ------ | --------------- |
+| Direct | ❌              |
+| ABDM   | ✅              |
+| Aria2  | ✅              |
+| IDM    | ❌              |
 
 ### Direct
 
@@ -66,7 +75,7 @@ This exports an IDM-specific format, which is a file with the ".ef2" file extens
 
 In IDM, go to Tasks → Import → From "IDM export file" → Select the .ef2 file.
 
-## About Folder Dwonload
+## About Folder Download
 
 > "Folder Download" can only be used with ABDM and Aria2, and it is **still in the testing phase**.
 

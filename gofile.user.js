@@ -3,8 +3,8 @@
 // @name:zh-CN         GoFile 增强
 // @namespace          https://github.com/ewigl/gofile-enhanced
 // @version            1.1.0
-// @description        Batch-download GoFiles. Folder download. Automatically bypass high traffic alert. Use direct links. Built-in support for download managers like AB Download Manager, Aria2, and IDM.
-// @description:zh-CN  GoFile 文件批量下载。支持直链下载、下载文件夹内容、绕过流量警告。可以配合 AB Download Manager、Aria2、IDM 等下载器使用。
+// @description        Batch-download GoFiles. Folder download. Automatically bypass high traffic alert. Built-in support for download managers including AB Download Manager, Aria2, and IDM.
+// @description:zh-CN  GoFile 文件批量下载。使用直链下载、下载文件夹内容、绕过流量警告。适配 AB Download Manager、Aria2、IDM 等下载器。
 // @author             Licht
 // @license            MIT
 // @homepageURL        https://github.com/ewigl/gofile-enhanced
