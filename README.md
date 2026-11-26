@@ -53,7 +53,7 @@ Not recommended when there are too many files, as a large number of browser tabs
 > Send files to AB Download Manager. **Folder download available.**
 
 > [!NOTE]
-> Make sure to configure the ABDM port correctly. The default port is 15151.
+> Make sure to configure the ABDM port and apiKey correctly. The default port is 15151.
 
 ![abdm](https://github.com/user-attachments/assets/71dabdaf-6bfb-4d59-bfb0-669b3893b43d)
 
