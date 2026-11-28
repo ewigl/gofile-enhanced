@@ -12,8 +12,7 @@ and
 ![cover](https://github.com/user-attachments/assets/b6831bfa-6838-412e-b71a-a1ed802ecee8)
 
 [GitHub](https://github.com/ewigl/gofile-enhanced) |
-[Greasy Fork](https://greasyfork.org/scripts/515250) |
-[中文文档](https://ewigl.github.io/projects/gofile-enhanced/)
+[Greasy Fork](https://greasyfork.org/scripts/515250)
 
 ## Usage
 
