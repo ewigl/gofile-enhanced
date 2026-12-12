@@ -54,6 +54,7 @@ Configure ABDM port and apiKey:
 Folder Download can only be used with ABDM and Aria2 now, and it is **still in the testing phase**.
 
 You need to properly configure the download folder for ABDM or Aria2 (Absolute path, default path is `D:/Downloads`).
+Avoid using directories that require administrator privileges (e.g., C: drive), as this may trigger an ABDM 500 error or cause downloads to fail.
 
 If you did not set the download folder,
 files may be downloaded to unexpected locations (usually the root directory of your download manager's or your drive's),
